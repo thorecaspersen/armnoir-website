@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support — ArmNoir</title>
+<meta name="description" content="Hjælp til ArmNoir: kontakt, spørgsmål og svar, og hvordan et score-link ser ud.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="/"><b>ArmNoir</b> <span>din stream i sort-hvid</span></a>
+  <nav><a href="/">Forside</a><a href="/privacy/">Privatlivspolitik</a><a href="/support/">Support</a><a href="#en">English</a></nav>
+</header>
+
+<h1>Support</h1>
+<p class="lede">Skriv til <a href="mailto:armnoir@thore.me">armnoir@thore.me</a>. Skriv gerne, hvilken version af iOS og watchOS du kører.</p>
+
+<h2>Spørgsmål og svar</h2>
+<h3>Streamen starter ikke</h3>
+<p>Linket skal begynde med https og pege på en HLS-stream, typisk en adresse, der ender på .m3u8. Streams med kopibeskyttelse kan ikke afspilles.</p>
+<h3>Uret kan ikke nås</h3>
+<p>Åbn ArmNoir på uret, og hav telefonen i nærheden. Streamen skifter, når uret er i nærheden igen.</p>
+<h3>Hvordan skifter jeg visning?</h3>
+<p>Swipe ned på uret for den næste visning og op for den forrige. Når billedet fylder hele skærmen, kan du trække det til siden. Zoom og live score slår du til i Indstillinger på telefonen. Er du zoomet ind, så dobbelttryk, før du swiper.</p>
+<h3>Lyden stopper, når jeg sænker armen</h3>
+<p>Slå <b>Indstillinger → Hold uret vågent</b> og <b>Lyd, når armen er nede</b> til på telefonen.</p>
+
+<h2 id="score">Score-links</h2>
+<p>Et score-link er en https-adresse, der svarer med stillingen som JSON. Uret henter den hvert 20. sekund. <code>homeScore</code>, <code>awayScore</code> og <code>status</code> kan udelades.</p>
+<pre>{
+  "home": "Blue",
+  "away": "Red",
+  "homeScore": 2,
+  "awayScore": 1,
+  "status": "Live"
+}</pre>
+<p>Prøv med <code>https://armnoir.thore.me/score.json</code>.</p>
+
+<div class="lang">
+<h2 id="en">In English</h2>
+<p class="lede">Write to <a href="mailto:armnoir@thore.me">armnoir@thore.me</a>. Please say which versions of iOS and watchOS you use.</p>
+<h3>The stream does not start</h3>
+<p>The link must begin with https and point to an HLS stream, usually an address ending in .m3u8. Copy-protected streams cannot be played.</p>
+<h3>The watch cannot be reached</h3>
+<p>Open ArmNoir on the watch and keep the phone nearby. The stream changes when the watch is nearby again.</p>
+<h3>How do I change the view?</h3>
+<p>Swipe down on the watch for the next view and up for the one before. When the picture fills the screen, you can drag it sideways. Zoom and live scores are switched on in Settings on the phone. If you are zoomed in, double tap before you swipe.</p>
+<h3>The sound stops when I lower my arm</h3>
+<p>Turn on <b>Settings → Keep watch awake</b> and <b>Sound when arm is down</b> on the phone.</p>
+<h3>Score links</h3>
+<p>A score link is an https address that answers with the score as JSON, as shown above. The watch fetches it every 20 seconds. <code>homeScore</code>, <code>awayScore</code> and <code>status</code> may be left out. Try <code>https://armnoir.thore.me/score.json</code>.</p>
+</div>
+</div>
+</body>
+</html>
