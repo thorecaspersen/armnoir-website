@@ -28,7 +28,9 @@
 <p>Slå <b>Indstillinger → Hold uret vågent</b> og <b>Lyd, når armen er nede</b> til på telefonen.</p>
 
 <h2 id="score">Score-links</h2>
-<p>Et score-link er en https-adresse, der svarer med stillingen som JSON. Uret henter den hvert 20. sekund. <code>homeScore</code>, <code>awayScore</code> og <code>status</code> kan udelades.</p>
+<p>Et score-link er en https-adresse, der svarer med kampe som JSON. Appen finder selv hold, stilling og tid. Uret henter linket hvert 20. sekund.</p>
+<p>Almindelige hjemmesider og links, der kræver login, virker ikke.</p>
+<p>Du kan også lave dit eget link. Det skal bare svare sådan:</p>
 <pre>{
   "home": "Blue",
   "away": "Red",
@@ -50,7 +52,9 @@
 <h3>The sound stops when I lower my arm</h3>
 <p>Turn on <b>Settings → Keep watch awake</b> and <b>Sound when arm is down</b> on the phone.</p>
 <h3>Score links</h3>
-<p>A score link is an https address that answers with the score as JSON, as shown above. The watch fetches it every 20 seconds. <code>homeScore</code>, <code>awayScore</code> and <code>status</code> may be left out. Try <code>https://armnoir.thore.me/score.json</code>.</p>
+<p>A score link is an https address that answers with matches as JSON. The app finds teams, score and time by itself. The watch fetches the link every 20 seconds.</p>
+<p>Ordinary web pages and links that need a login do not work.</p>
+<p>You can also make your own link. It just has to answer as shown above. Try <code>https://armnoir.thore.me/score.json</code>.</p>
 </div>
 </div>
 </body>
