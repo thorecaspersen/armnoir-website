@@ -19,7 +19,7 @@
 
 <h2>Spørgsmål og svar</h2>
 <h3>Streamen starter ikke</h3>
-<p>Linket skal begynde med https og pege på en HLS-stream, typisk en adresse, der ender på .m3u8. Streams med kopibeskyttelse kan ikke afspilles.</p>
+<p>Linket skal begynde med https og pege på en HLS-stream, typisk en adresse, der ender på .m3u8, eller på en MP4-fil. Streams med kopibeskyttelse kan ikke afspilles.</p>
 <h3>Uret kan ikke nås</h3>
 <p>Åbn ArmNoir på uret, og hav telefonen i nærheden. Streamen skifter, når uret er i nærheden igen.</p>
 <h3>Hvordan skifter jeg skærm?</h3>
@@ -28,7 +28,7 @@
 <p>Slå <b>Indstillinger → Hold uret vågent</b> og <b>Lyd, når armen er nede</b> til på telefonen.</p>
 
 <h2 id="score">Score-links</h2>
-<p>Et score-link er en https-adresse, der svarer med kampe som JSON. Appen finder selv hold, stilling og tid. Uret henter linket hvert 20. sekund.</p>
+<p>Et score-link er en https-adresse, der svarer med kampe som JSON. Appen finder selv hold, stilling og tid. Du vælger selv for hvert link, hvor tit uret henter det.</p>
 <p>Almindelige hjemmesider og links, der kræver login, virker ikke.</p>
 <p>Du kan også lave dit eget link. Det skal bare svare sådan:</p>
 <pre>{
@@ -40,11 +40,26 @@
 }</pre>
 <p>Prøv med <code>https://armnoir.thore.me/score.json</code>.</p>
 
+<h2 id="links">Hvor finder jeg lovlige links?</h2>
+<p>Du må kun bruge links, du har ret til. Det her er steder at begynde. Vi har ingen aftale med dem.</p>
+<h3>Streams og film</h3>
+<ul>
+  <li><b>Dit eget.</b> Et kamera, en optagelse eller en server, der kan sende HLS over https.</li>
+  <li><b>Apples teststreams.</b> <a href="https://developer.apple.com/streaming/examples/">developer.apple.com/streaming/examples</a>. De er lavet til at prøve afspillere med.</li>
+  <li><b>Internet Archive.</b> <a href="https://archive.org/details/feature_films">archive.org/details/feature_films</a>. Gamle film, mange uden ophavsret. Kopiér linket til filmens MP4-fil. Tjek rettighederne på filmens egen side. De kan være anderledes i dit land.</li>
+  <li><b>Tv-stationer og foreninger.</b> Kun når de selv giver dig et link, du må bruge.</li>
+</ul>
+<h3>Stillinger</h3>
+<ul>
+  <li><b>OpenLigaDB.</b> <code>https://api.openligadb.de/getmatchdata/pl</code>. Data fra <a href="https://www.openligadb.de">OpenLigaDB</a>, skrevet af frivillige, under licensen ODbL 1.0. Skift pl ud med bl1 eller ucl for andre turneringer. Sæt opdateringen til 30 sekunder eller mere. Det beder de om.</li>
+  <li><b>Din egen fil.</b> Læg en lille JSON-fil på din egen hjemmeside, som vist ovenfor.</li>
+</ul>
+
 <div class="lang">
 <h2 id="en">In English</h2>
 <p class="lede">Write to <a href="mailto:armnoir@thore.me">armnoir@thore.me</a>. Please say which versions of iOS and watchOS you use.</p>
 <h3>The stream does not start</h3>
-<p>The link must begin with https and point to an HLS stream, usually an address ending in .m3u8. Copy-protected streams cannot be played.</p>
+<p>The link must begin with https and point to an HLS stream, usually an address ending in .m3u8, or to an MP4 file. Copy-protected streams cannot be played.</p>
 <h3>The watch cannot be reached</h3>
 <p>Open ArmNoir on the watch and keep the phone nearby. The stream changes when the watch is nearby again.</p>
 <h3>How do I change the display?</h3>
@@ -52,9 +67,19 @@
 <h3>The sound stops when I lower my arm</h3>
 <p>Turn on <b>Settings → Keep watch awake</b> and <b>Sound when arm is down</b> on the phone.</p>
 <h3>Score links</h3>
-<p>A score link is an https address that answers with matches as JSON. The app finds teams, score and time by itself. The watch fetches the link every 20 seconds.</p>
+<p>A score link is an https address that answers with matches as JSON. The app finds teams, score and time by itself. For each link, you choose how often the watch fetches it.</p>
 <p>Ordinary web pages and links that need a login do not work.</p>
 <p>You can also make your own link. It just has to answer as shown above. Try <code>https://armnoir.thore.me/score.json</code>.</p>
+<h3 id="links-en">Where do I find legal links?</h3>
+<p>You may only use links you have the right to use. These are places to start. We are not affiliated with them.</p>
+<ul>
+  <li><b>Your own.</b> A camera, a recording or a server that can send HLS over https.</li>
+  <li><b>Apple's test streams.</b> <a href="https://developer.apple.com/streaming/examples/">developer.apple.com/streaming/examples</a>. Made for testing players.</li>
+  <li><b>Internet Archive.</b> <a href="https://archive.org/details/feature_films">archive.org/details/feature_films</a>. Old films, many of them out of copyright. Copy the link to the film's MP4 file. Check the rights on the film's own page. They may differ in your country.</li>
+  <li><b>TV stations and clubs.</b> Only when they give you a link you may use.</li>
+  <li><b>Scores: OpenLigaDB.</b> <code>https://api.openligadb.de/getmatchdata/pl</code>. Data from <a href="https://www.openligadb.de">OpenLigaDB</a>, entered by volunteers, under the ODbL 1.0 licence. Replace pl with bl1 or ucl for other competitions. Set the updates to 30 seconds or more, as they ask.</li>
+  <li><b>Scores: your own file.</b> Put a small JSON file on your own website, as shown above.</li>
+</ul>
 </div>
 </div>
 </body>
